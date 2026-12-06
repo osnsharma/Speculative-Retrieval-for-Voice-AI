@@ -18,6 +18,14 @@
       "final_ms": 540
     },
     {
+      "id": "blinking-red",
+      "title": "Router keeps blinking red",
+      "expected_article": "red-light",
+      "partial": "My router keeps blinking red.",
+      "final": "My router keeps blinking red.",
+      "final_ms": 540
+    },
+    {
       "id": "in-flight",
       "title": "Early search still running",
       "expected_article": "wifi-password",

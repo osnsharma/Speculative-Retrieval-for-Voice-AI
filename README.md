@@ -52,12 +52,13 @@ python3 demo_server.py
 ```
 
 Open [the local demo](http://127.0.0.1:8000). With the default 150 ms injected
-delay, run **Wi-Fi password** to see reuse and **Blinking red after an update**
-to see a fresh final search. **Early search still running** demonstrates the
+delay, compare **Router keeps blinking red** with **Blinking red after an update**.
+Both start with the same partial transcript. The first reuses its result and
+the second runs a fresh final search. **Early search still running** demonstrates the
 in-flight fallback. Both timelines use the same scale. Animation is slowed for
 readability and labels retain the measured timestamps.
 
-The first two cases include synthetic caller recordings with independent audio
+The password and blinking-red cases include synthetic caller recordings with independent audio
 controls. Transcript events come from JSON. The demo does not perform live
 speech recognition or generate a spoken reply. The timings end at retrieval
 selection.

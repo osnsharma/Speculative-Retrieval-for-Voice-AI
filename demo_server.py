@@ -18,6 +18,7 @@ ASSETS = {
     "/replay.js": ("replay.js", "text/javascript; charset=utf-8"),
     "/audio/reuse.wav": ("audio/reuse.wav", "audio/wav"),
     "/audio/late-detail.wav": ("audio/late-detail.wav", "audio/wav"),
+    "/audio/blinking-red.wav": ("audio/blinking-red.wav", "audio/wav"),
 }
 
 
