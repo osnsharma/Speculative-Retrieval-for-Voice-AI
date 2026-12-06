@@ -1,0 +1,29 @@
+{
+  "source": "simulated",
+  "cases": [
+    {
+      "id": "reuse",
+      "title": "Wi-Fi password",
+      "expected_article": "wifi-password",
+      "partial": "How do I change my Wi-Fi password",
+      "final": "How do I change my Wi-Fi password?",
+      "final_ms": 540
+    },
+    {
+      "id": "late-detail",
+      "title": "Blinking red after an update",
+      "expected_article": "firmware-recovery",
+      "partial": "My router keeps blinking red.",
+      "final": "My router keeps blinking red after a firmware update.",
+      "final_ms": 540
+    },
+    {
+      "id": "in-flight",
+      "title": "Early search still running",
+      "expected_article": "wifi-password",
+      "partial": "Change my Wi-Fi password",
+      "final": "Change my Wi-Fi password.",
+      "final_ms": 60
+    }
+  ]
+}

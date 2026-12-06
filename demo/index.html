@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speculative Retrieval for Voice AI</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/replay.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Speculative Retrieval<br>for Voice AI</h1>
+      <p>Compare when two retrieval strategies find an answer to the same simulated transcript.</p>
+    </header>
+
+    <form id="controls">
+      <label>Support case <select id="case" disabled></select></label>
+      <label>Injected delay per search
+        <select id="delay">
+          <option value="0">0 ms · local SQLite</option>
+          <option value="150" selected>150 ms</option>
+          <option value="300">300 ms</option>
+        </select>
+      </label>
+      <button id="run" disabled>Run replay</button>
+    </form>
+
+    <section id="transcript" aria-label="Simulated transcript" hidden>
+      <dl>
+        <div><dt>Simulated partial</dt><dd id="partial"></dd></div>
+        <div><dt>Simulated final</dt><dd id="final"></dd></div>
+      </dl>
+      <div id="audio-block" hidden>
+        <label for="caller">Synthetic caller audio · independent playback</label>
+        <audio id="caller" controls preload="metadata"></audio>
+      </div>
+    </section>
+    <p id="status" role="status">Loading cases…</p>
+    <div id="timelines" hidden>
+      <div class="legend">
+        <span class="final-key">Final transcript</span>
+        <span class="early-key">Early search</span>
+        <span class="search-key">Final search</span>
+        <span class="accepted-key">Accepted result</span>
+      </div>
+      <div id="lanes"></div>
+    </div>
+  </main>
+</body>
+</html>

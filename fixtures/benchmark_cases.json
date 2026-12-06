@@ -1,0 +1,197 @@
+{
+  "source": "simulated",
+  "cases": [
+    {
+      "id": "stable-1",
+      "category": "stable",
+      "expected_article": "wifi-password",
+      "partial": "Change my Wi-Fi password",
+      "final": "Change my Wi-Fi password?",
+      "final_ms": 155
+    },
+    {
+      "id": "stable-2",
+      "category": "stable",
+      "expected_article": "firmware-recovery",
+      "partial": "Firmware update recovery",
+      "final": "Firmware update recovery.",
+      "final_ms": 160
+    },
+    {
+      "id": "stable-3",
+      "category": "stable",
+      "expected_article": "red-light",
+      "partial": "Blinking red status light",
+      "final": "Blinking red status light!",
+      "final_ms": 165
+    },
+    {
+      "id": "stable-4",
+      "category": "stable",
+      "expected_article": "slow-wifi",
+      "partial": "Slow Wi-Fi speeds",
+      "final": "Slow Wi-Fi speeds.",
+      "final_ms": 170
+    },
+    {
+      "id": "stable-5",
+      "category": "stable",
+      "expected_article": "wifi-password",
+      "partial": "Where is the Wi-Fi password setting",
+      "final": "Where is the Wi-Fi password setting?",
+      "final_ms": 60
+    },
+    {
+      "id": "stable-6",
+      "category": "stable",
+      "expected_article": "red-light",
+      "partial": "The router is blinking red",
+      "final": "The router is blinking red, red.",
+      "final_ms": 180
+    },
+    {
+      "id": "vague-1",
+      "category": "vague",
+      "expected_article": "wifi-password",
+      "partial": "I need help",
+      "final": "I need help changing my Wi-Fi password.",
+      "final_ms": 155
+    },
+    {
+      "id": "vague-2",
+      "category": "vague",
+      "expected_article": "slow-wifi",
+      "partial": "My router is acting up",
+      "final": "My router is acting up with slow Wi-Fi speeds.",
+      "final_ms": 160
+    },
+    {
+      "id": "vague-3",
+      "category": "vague",
+      "expected_article": "firmware-recovery",
+      "partial": "What should I do",
+      "final": "What should I do for firmware update recovery?",
+      "final_ms": 165
+    },
+    {
+      "id": "vague-4",
+      "category": "vague",
+      "expected_article": "red-light",
+      "partial": "The router has a problem",
+      "final": "The router has a blinking red status light.",
+      "final_ms": 170
+    },
+    {
+      "id": "vague-5",
+      "category": "vague",
+      "expected_article": "wifi-password",
+      "partial": "Where do I go",
+      "final": "Where do I go to change the Wi-Fi password?",
+      "final_ms": 175
+    },
+    {
+      "id": "vague-6",
+      "category": "vague",
+      "expected_article": "slow-wifi",
+      "partial": "I have a question",
+      "final": "I have a question about slow Wi-Fi speeds.",
+      "final_ms": 180
+    },
+    {
+      "id": "late-detail-1",
+      "category": "late-detail",
+      "expected_article": "firmware-recovery",
+      "partial": "The router is blinking red",
+      "final": "The router is blinking red after a firmware update.",
+      "final_ms": 155
+    },
+    {
+      "id": "late-detail-2",
+      "category": "late-detail",
+      "expected_article": "wifi-password",
+      "partial": "I want to change the Wi-Fi password",
+      "final": "I want to change the Wi-Fi password and reconnect devices.",
+      "final_ms": 160
+    },
+    {
+      "id": "late-detail-3",
+      "category": "late-detail",
+      "expected_article": "slow-wifi",
+      "partial": "My Wi-Fi is slow",
+      "final": "My Wi-Fi is slow in the next room.",
+      "final_ms": 165
+    },
+    {
+      "id": "late-detail-4",
+      "category": "late-detail",
+      "expected_article": "firmware-recovery",
+      "partial": "Firmware update failed",
+      "final": "Firmware update failed and I see the recovery screen.",
+      "final_ms": 170
+    },
+    {
+      "id": "late-detail-5",
+      "category": "late-detail",
+      "expected_article": "red-light",
+      "partial": "Blinking red light",
+      "final": "Blinking red light after checking the power adapter.",
+      "final_ms": 175
+    },
+    {
+      "id": "late-detail-6",
+      "category": "late-detail",
+      "expected_article": "slow-wifi",
+      "partial": "Slow Wi-Fi speeds",
+      "final": "Slow Wi-Fi speeds even near the router.",
+      "final_ms": 180
+    },
+    {
+      "id": "correction-1",
+      "category": "correction",
+      "expected_article": "wifi-password",
+      "partial": "The Wi-Fi is slow",
+      "final": "Correction: I need to change the Wi-Fi password.",
+      "final_ms": 155
+    },
+    {
+      "id": "correction-2",
+      "category": "correction",
+      "expected_article": "red-light",
+      "partial": "I thought it was a firmware update",
+      "final": "Actually the status light is blinking red after checking the cable.",
+      "final_ms": 160
+    },
+    {
+      "id": "correction-3",
+      "category": "correction",
+      "expected_article": "slow-wifi",
+      "partial": "I need a new password",
+      "final": "Actually I need help with slow Wi-Fi speeds.",
+      "final_ms": 165
+    },
+    {
+      "id": "correction-4",
+      "category": "correction",
+      "expected_article": "firmware-recovery",
+      "partial": "The router has a blinking red light",
+      "final": "Correction: the issue is firmware update recovery.",
+      "final_ms": 170
+    },
+    {
+      "id": "correction-5",
+      "category": "correction",
+      "expected_article": "wifi-password",
+      "partial": "I want firmware recovery",
+      "final": "Sorry, my question is how to change the Wi-Fi password.",
+      "final_ms": 175
+    },
+    {
+      "id": "correction-6",
+      "category": "correction",
+      "expected_article": "red-light",
+      "partial": "My router has slow Wi-Fi",
+      "final": "Actually the router just has a blinking red status light.",
+      "final_ms": 180
+    }
+  ]
+}

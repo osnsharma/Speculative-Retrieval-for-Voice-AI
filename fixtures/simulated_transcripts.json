@@ -1,0 +1,29 @@
+{
+  "source": "simulated",
+  "events": [
+    {
+      "at_ms": 0,
+      "turn": "password",
+      "kind": "partial",
+      "text": "How do I change"
+    },
+    {
+      "at_ms": 260,
+      "turn": "password",
+      "kind": "final",
+      "text": "How do I change my Wi-Fi password?"
+    },
+    {
+      "at_ms": 500,
+      "turn": "late-correction",
+      "kind": "partial",
+      "text": "My router keeps blinking red. I think the power cable is loose."
+    },
+    {
+      "at_ms": 880,
+      "turn": "late-correction",
+      "kind": "final",
+      "text": "Actually, the cable is secure. My router started blinking red after a firmware update."
+    }
+  ]
+}
